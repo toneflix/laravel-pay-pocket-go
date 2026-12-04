@@ -2,7 +2,7 @@ module github.com/toneflix/laravel-pay-pocket-go
 
 go 1.27
 
-require go.laravel.com v0.1.2
+require go.laravel.com v0.2.0
 
 require (
 	filippo.io/edwards25519 v1.2.0 // indirect
